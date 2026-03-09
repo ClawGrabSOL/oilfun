@@ -120,7 +120,7 @@ export default function Page() {
             <a href="https://github.com/oilfun" target="_blank" rel="noopener noreferrer" className="btn-outline" style={{ padding: "6px 14px", fontSize: 12 }}>
               <Github size={13} /> GitHub
             </a>
-            <a href="#buy" className="btn-white" style={{ padding: "6px 16px", fontSize: 12 }}>
+            <a href="https://pump.fun/coin/Dbh88To1e5tHTZ1XPNFEGjMvyUE31UXkrVH4Lpr9pump" target="_blank" rel="noopener noreferrer" className="btn-white" style={{ padding: "6px 16px", fontSize: 12 }}>
               Buy $OILFUN
             </a>
           </div>
@@ -144,7 +144,7 @@ export default function Page() {
               No manual steps. Code runs the barrel.
             </p>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-              <a href="#buy" className="btn-white">Buy $OILFUN →</a>
+              <a href="https://pump.fun/coin/Dbh88To1e5tHTZ1XPNFEGjMvyUE31UXkrVH4Lpr9pump" target="_blank" rel="noopener noreferrer" className="btn-white">Buy $OILFUN →</a>
               <a href="#how" className="btn-outline">How it works</a>
             </div>
           </div>
@@ -320,17 +320,17 @@ export default function Page() {
             <div style={{ marginBottom: 20 }}>
               <Image src="/logo.png" alt="oilfun" width={52} height={52} className="pixel-logo" style={{ margin: "0 auto 16px", display: "block" }} />
               <div style={{ fontSize: 13, color: "#444", fontFamily: "monospace", marginBottom: 6 }}>contract address</div>
-              <CopyBtn text="TBA — launching soon" />
+              <CopyBtn text="Dbh88To1e5tHTZ1XPNFEGjMvyUE31UXkrVH4Lpr9pump" />
             </div>
-            <a href="#" className="btn-white" style={{ width: "100%", justifyContent: "center" }}>
-              Buy on DEX →
+            <a href="https://pump.fun/coin/Dbh88To1e5tHTZ1XPNFEGjMvyUE31UXkrVH4Lpr9pump" target="_blank" rel="noopener noreferrer" className="btn-white" style={{ width: "100%", justifyContent: "center" }}>
+              Buy on pump.fun →
             </a>
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 3 }}>
             {[
               { label: "Token", val: "$OILFUN" },
-              { label: "Network", val: "TBA" },
+              { label: "Network", val: "Solana" },
               { label: "Fee Usage", val: "Oil CFDs" },
               { label: "Treasury", val: "On-chain" },
             ].map(r => (
